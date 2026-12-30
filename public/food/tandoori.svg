@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b1d14"/>
+      <stop offset="100%" stop-color="#1f110d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#bg)"/>
+  <circle cx="200" cy="145" r="120" fill="url(#glow)"/>
+  <ellipse cx="200" cy="158" rx="118" ry="62" fill="#f8f5f0" stroke="#e2d8c8" stroke-width="4"/>
+  <ellipse cx="200" cy="158" rx="96" ry="48" fill="#ede6da"/>
+  <line x1="115" y1="125" x2="285" y2="178" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+  <line x1="120" y1="176" x2="282" y2="128" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+  <rect x="138" y="122" width="32" height="26" rx="8" fill="#c2410c"/>
+  <rect x="176" y="132" width="32" height="26" rx="8" fill="#d97706"/>
+  <rect x="214" y="140" width="32" height="26" rx="8" fill="#b45309"/>
+  <circle cx="152" cy="134" r="3" fill="#451a03"/>
+  <circle cx="192" cy="142" r="3" fill="#451a03"/>
+  <circle cx="228" cy="154" r="3" fill="#451a03"/>
+  <ellipse cx="182" cy="176" rx="18" ry="10" fill="#16a34a"/>
+  <ellipse cx="235" cy="122" rx="12" ry="8" fill="#15803d"/>
+  <circle cx="252" cy="162" r="10" fill="#fde047"/>
+  <path d="M180 78 C176 62, 190 54, 186 40" stroke="#fdba74" stroke-width="2.5" stroke-opacity="0.45" stroke-linecap="round"/>
+  <path d="M210 72 C206 56, 220 48, 216 34" stroke="#fdba74" stroke-width="2.5" stroke-opacity="0.4" stroke-linecap="round"/>
+  <text x="24" y="34" fill="#fdba74" font-family="Inter,sans-serif" font-size="11" font-weight="700" letter-spacing="2">TANDOORI &amp; CHARCOAL</text>
+</svg>

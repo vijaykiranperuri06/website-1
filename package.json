@@ -1,0 +1,35 @@
+{
+  "name": "saffron-slate-rms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Complete Restaurant Management System with QR Digital Menu, KOT Routing, Multi-Role Dashboards, Billing, Feedback & Loyalty",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "node --watch server/index.mjs",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "seed": "node server/seed.mjs --force",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node scripts/e2e-test.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^2.15.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "@vitejs/plugin-react": "^4.5.0"
+  }
+}

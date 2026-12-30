@@ -18,6 +18,8 @@ npm start
 # Open http://localhost:3001
 ```
 
+For production, set `RMS_SECRET` to a securely generated random value in the server environment. Development runs generate an ephemeral secret automatically, so sessions will be invalidated when the server restarts.
+
 For live frontend development:
 ```bash
 npm run dev
